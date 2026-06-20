@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Fleuve Congo et forêt équatoriale">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#083344"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#075985"/></linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky2)"/>
+  <path d="M0 335 C160 270 300 310 465 280 C620 250 770 210 950 235 C1060 250 1130 290 1200 270 L1200 700 L0 700 Z" fill="#14532d"/>
+  <path d="M0 475 C170 395 310 420 460 390 C640 354 740 300 940 345 C1050 370 1125 400 1200 365 L1200 700 L0 700 Z" fill="#052e16"/>
+  <path d="M430 700 C420 610 460 560 520 505 C610 425 620 370 585 300 C565 260 570 230 615 210 C655 193 705 205 745 230 C810 270 815 345 765 420 C720 488 690 555 730 700 Z" fill="url(#river)" opacity="0.96"/>
+  <path d="M535 475 C590 420 660 398 725 358" stroke="#bae6fd" stroke-width="12" fill="none" opacity="0.5"/>
+  <g fill="#bbf7d0" opacity="0.55">
+    <ellipse cx="110" cy="394" rx="22" ry="7"/><ellipse cx="190" cy="420" rx="16" ry="5"/><ellipse cx="988" cy="370" rx="28" ry="7"/><ellipse cx="1070" cy="415" rx="17" ry="5"/>
+  </g>
+</svg>

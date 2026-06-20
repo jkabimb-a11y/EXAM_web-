@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Volcans des Virunga au lever du soleil">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#102a43"/><stop offset="0.45" stop-color="#ff9f1c"/><stop offset="1" stop-color="#f7d794"/></linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4332"/><stop offset="1" stop-color="#081c15"/></linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <circle cx="230" cy="245" r="78" fill="#ffd166" opacity="0.92"/>
+  <path d="M0 430 L160 260 L330 430 Z" fill="#253237" opacity="0.94"/>
+  <path d="M210 430 L470 175 L770 430 Z" fill="#1f2937" opacity="0.97"/>
+  <path d="M520 430 L735 220 L980 430 Z" fill="#2b2d42" opacity="0.92"/>
+  <path d="M790 430 L1060 170 L1200 430 Z" fill="#1a1a2e" opacity="0.96"/>
+  <path d="M0 435 C120 395 230 455 360 422 C520 384 610 455 760 418 C930 375 1010 445 1200 405 L1200 700 L0 700 Z" fill="url(#forest)"/>
+  <g opacity="0.35" fill="#95d5b2">
+    <circle cx="85" cy="545" r="8"/><circle cx="132" cy="566" r="6"/><circle cx="184" cy="528" r="7"/><circle cx="270" cy="575" r="5"/><circle cx="370" cy="540" r="8"/><circle cx="472" cy="588" r="5"/><circle cx="610" cy="540" r="7"/><circle cx="706" cy="572" r="6"/><circle cx="842" cy="535" r="8"/><circle cx="972" cy="578" r="7"/><circle cx="1100" cy="544" r="6"/>
+  </g>
+</svg>

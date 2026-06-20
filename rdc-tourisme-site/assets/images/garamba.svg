@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Savane de la Garamba">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="0.55" stop-color="#fde68a"/><stop offset="1" stop-color="#92400e"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#g)"/>
+  <circle cx="720" cy="115" r="65" fill="#fff7ed" opacity="0.75"/>
+  <path d="M0 380 C165 330 260 390 430 352 C600 315 710 382 900 342 L900 600 L0 600 Z" fill="#854d0e" opacity="0.88"/>
+  <path d="M145 410 C190 360 235 360 270 410 C245 386 220 383 195 410 Z" fill="#1f2937"/><rect x="190" y="400" width="15" height="70" rx="7" fill="#1f2937"/><rect x="236" y="403" width="13" height="65" rx="7" fill="#1f2937"/>
+  <path d="M580 395 h92 c22 0 42 20 42 42 v6 h-176 v-8 c0-22 18-40 42-40z" fill="#1f2937"/><rect x="600" y="438" width="12" height="62" rx="6" fill="#1f2937"/><rect x="690" y="438" width="12" height="62" rx="6" fill="#1f2937"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Forêt du Kahuzi-Biega">
+  <rect width="900" height="600" fill="#064e3b"/>
+  <circle cx="145" cy="95" r="70" fill="#fef3c7" opacity="0.85"/>
+  <path d="M0 330 L150 170 L300 330 Z" fill="#173f35"/><path d="M170 330 L430 105 L720 330 Z" fill="#0f2f2a"/><path d="M570 330 L755 155 L900 330 Z" fill="#12372f"/>
+  <path d="M0 360 C150 310 260 392 410 342 C560 292 650 380 900 320 L900 600 L0 600 Z" fill="#021c14"/>
+  <g fill="#34d399" opacity="0.6"><circle cx="90" cy="455" r="12"/><circle cx="170" cy="490" r="8"/><circle cx="260" cy="430" r="13"/><circle cx="410" cy="468" r="9"/><circle cx="540" cy="422" r="11"/><circle cx="690" cy="482" r="10"/><circle cx="810" cy="435" r="13"/></g>
+</svg>

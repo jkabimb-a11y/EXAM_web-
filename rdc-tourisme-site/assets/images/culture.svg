@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Culture congolaise, musique et art">
+  <rect width="900" height="600" fill="#451a03"/>
+  <circle cx="455" cy="290" r="210" fill="#f59e0b" opacity="0.25"/>
+  <path d="M200 420 C260 285 340 230 455 250 C570 270 640 330 700 420 Z" fill="#7c2d12"/>
+  <circle cx="452" cy="205" r="70" fill="#fef3c7"/>
+  <path d="M335 238 C380 145 520 145 570 238 C530 205 390 204 335 238Z" fill="#1f2937"/>
+  <rect x="230" y="385" width="150" height="120" rx="35" fill="#f97316"/><rect x="530" y="385" width="150" height="120" rx="35" fill="#dc2626"/>
+  <g stroke="#fef3c7" stroke-width="8" fill="none" opacity="0.75"><path d="M260 415 C300 460 340 460 370 415"/><path d="M560 415 C600 460 640 460 670 415"/></g>
+</svg>
